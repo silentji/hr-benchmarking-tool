@@ -1,0 +1,49 @@
+.header {
+  flex: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  height: 64px;
+  padding: 0 var(--space-7);
+  border-bottom: 1px solid var(--border);
+}
+.title {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  width: fit-content;
+  text-overflow: ellipsis;
+  font-size: 14px;
+  font-weight: 500;
+}
+.right {
+  flex: none;
+}
+.burger {
+  display: none;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+}
+.mock {
+  padding: var(--space-1) var(--space-2);
+  border-radius: 6px;
+  background: var(--warn-bg);
+  font-size: 11px;
+  color: var(--warn-fg);
+}
+
+@media (max-width: 900px) {
+  .header {
+    padding: 0 var(--space-4);
+  }
+
+  .burger {
+    display: grid;
+    margin-left: -var(--space-2);
+  }
+}

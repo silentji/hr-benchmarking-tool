@@ -1,0 +1,70 @@
+.history {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  margin: var(--space-4) -var(--space-2) 0;
+  padding: 0 var(--space-2);
+}
+.empty {
+  font-size: 13px;
+  color: var(--text-3);
+  padding-top: var(--space-2);
+}
+.group + .group {
+  margin-top: var(--space-4);
+}
+.label {
+  margin-bottom: var(--space-2);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+.item {
+  display: block;
+  margin-bottom: var(--space-1);
+  padding: 10px var(--space-3);
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text-2);
+}
+.item span {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.item:hover {
+  background: var(--bg-hover);
+}
+.active,
+.active:hover {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-weight: 500;
+}
+.skeleton {
+  height: 14px;
+  margin: 14px var(--space-3);
+  border-radius: 6px;
+  background: linear-gradient(90deg, var(--skeleton-line), var(--skeleton-line-2), var(--skeleton-line));
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite linear;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.retry {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent-text);
+  font-size: 13px;
+  text-decoration: underline;
+}
